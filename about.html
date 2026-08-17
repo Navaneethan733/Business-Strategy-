@@ -261,16 +261,16 @@
     ============================================================ */
     .about-hero-section {
       margin-top: 68px;
-      padding: 50px 24px;
-      max-width: 100%;
+      padding: 48px 48px 60px;
+      max-width: 1320px;
       margin-left: auto;
       margin-right: auto;
     }
 
     .about-hero-grid {
       display: grid;
-      grid-template-columns: 1.1fr 1fr 0.9fr;
-      gap: 32px;
+      grid-template-columns: 1.15fr 1fr 0.95fr;
+      gap: 28px;
       align-items: stretch;
     }
 
@@ -280,12 +280,13 @@
       flex-direction: column;
       justify-content: center;
       gap: 18px;
+      padding-right: 12px;
     }
 
     .sub-tag {
       font-size: 14px;
       font-weight: 500;
-      color: #666;
+      color: #666666;
     }
 
     .about-hero-left h1 {
@@ -293,14 +294,14 @@
       font-size: clamp(28px, 3.2vw, 42px);
       font-weight: 700;
       line-height: 1.2;
-      color: #111;
+      color: #111111;
       letter-spacing: -0.5px;
     }
 
     .about-hero-left p {
       font-size: 14.5px;
       line-height: 1.65;
-      color: #555;
+      color: #555555;
     }
 
     .trusted-avatars-wrap {
@@ -316,7 +317,7 @@
     .avatar-row img {
       width: 38px; height: 38px;
       border-radius: 50%;
-      border: 2px solid #fff;
+      border: 2px solid #ffffff;
       margin-left: -10px;
       object-fit: cover;
     }
@@ -325,7 +326,7 @@
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 1px;
-      color: #333;
+      color: #333333;
       text-transform: uppercase;
     }
 
@@ -334,12 +335,15 @@
       border-radius: 24px;
       overflow: hidden;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+      display: flex;
     }
     .about-hero-center-img img {
       width: 100%;
       height: 100%;
-      min-height: 360px;
+      min-height: 400px;
       object-fit: cover;
+      object-position: center;
+      display: block;
       transition: transform 0.5s ease;
     }
     .about-hero-center-img:hover img { transform: scale(1.03); }
@@ -349,50 +353,56 @@
       display: flex;
       flex-direction: column;
       gap: 20px;
+      height: 100%;
     }
 
     .about-hero-right-top {
-      border-radius: 20px;
+      border-radius: 24px;
       overflow: hidden;
-      height: 200px;
+      height: 220px;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      display: flex;
     }
     .about-hero-right-top img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 8%;
+      display: block;
+      transition: transform 0.5s ease;
     }
+    .about-hero-right-top:hover img { transform: scale(1.03); }
 
     .about-hero-right-card {
-      background: linear-gradient(135deg, #a8a8a8 0%, #7d7d7d 100%);
-      border-radius: 20px;
+      background: linear-gradient(135deg, #9e9e9e 0%, #888888 100%);
+      border-radius: 24px;
       padding: 24px 20px;
-      color: #fff;
+      color: #ffffff;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      gap: 12px;
+      gap: 14px;
       flex: 1;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
     }
     .card-avatars {
       display: flex;
       justify-content: center;
     }
     .card-avatars img {
-      width: 34px; height: 34px;
+      width: 36px; height: 36px;
       border-radius: 50%;
-      border: 2px solid #fff;
+      border: 2px solid #ffffff;
       margin-left: -10px;
       object-fit: cover;
     }
     .card-avatars img:first-child { margin-left: 0; }
     .card-joining-text {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 600;
-      color: #f0f0f0;
+      color: #f5f5f5;
       line-height: 1.4;
     }
 
@@ -591,6 +601,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 10%;
     }
 
     .values-cards-grid {
@@ -720,14 +731,20 @@
       border-radius: 24px;
       overflow: hidden;
       box-shadow: 0 16px 40px rgba(0,0,0,0.1);
-      max-height: 320px;
+      display: flex;
+      height: 100%;
+      max-height: 300px;
     }
     .inn-right-photo img {
       width: 100%;
-      height: 320px;
+      height: 100%;
       object-fit: cover;
-      object-position: center;
+      object-position: center 35%;
       display: block;
+      transition: transform 0.5s ease;
+    }
+    .inn-right-photo:hover img {
+      transform: scale(1.03);
     }
 
     /* ============================================================
@@ -794,12 +811,13 @@
     .journey-card-img {
       border-radius: 14px;
       overflow: hidden;
-      height: 100px;
+      height: 140px;
     }
     .journey-card-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 15%;
     }
 
     /* ============================================================
@@ -1164,7 +1182,7 @@
       <!-- Col 3 Right Column -->
       <div class="about-hero-right">
         <div class="about-hero-right-top">
-          <img src="images/Rectangle 131.webp" alt="Executive presentation" />
+          <img src="images/About-2.webp" alt="Executive presentation" />
         </div>
         
         <div class="about-hero-right-card">
@@ -1348,7 +1366,7 @@
       </div>
 
       <div class="inn-right-photo">
-        <img src="images/Rectangle 131.webp" alt="Consultants reviewing strategy board" />
+        <img src="images/Rectangle 121.webp" alt="Consultants reviewing strategy board" />
       </div>
 
     </div>

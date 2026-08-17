@@ -330,7 +330,7 @@
     .latest-card-img {
       border-radius: 18px;
       overflow: hidden;
-      height: 200px;
+      height: 215px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.06);
     }
     .latest-card-img img {
@@ -423,7 +423,7 @@
     .insight-card-photo {
       border-radius: 14px;
       overflow: hidden;
-      height: 180px;
+      height: 210px;
     }
     .insight-card-photo img {
       width: 100%;
@@ -432,6 +432,26 @@
       transition: transform 0.5s ease;
     }
     .insight-card-item:hover .insight-card-photo img { transform: scale(1.04); }
+
+    /* Focal point alignment for people to ensure full faces and expressions are visible */
+    img[src*="Blog-7.webp"] {
+      object-position: center 12% !important;
+    }
+    img[src*="Blog-13.webp"] {
+      object-position: center 6% !important;
+    }
+    img[src*="Blog-16.webp"] {
+      object-position: center 4% !important;
+    }
+    img[src*="Blog-3.webp"],
+    img[src*="Blog-6.webp"],
+    img[src*="Blog-8.webp"],
+    img[src*="Blog-10.webp"],
+    img[src*="Blog-17.webp"],
+    img[src*="Blog-19.webp"],
+    img[src*="Blog-20.webp"] {
+      object-position: center 15% !important;
+    }
 
     .insight-meta-info {
       display: flex;

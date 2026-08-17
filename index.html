@@ -326,8 +326,14 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
       transition: transform 0.6s ease;
     }
+
+    #card-1 img { object-position: center 8%; }
+    #card-2 img { object-position: center 4%; }
+    #card-3 img { object-position: center 8%; }
+    #card-4 img { object-position: center 4%; }
 
     .card-item:hover {
       transform: translateY(-12px) scale(1.05) !important;
@@ -598,11 +604,11 @@
       position: relative;
       width: 100%;
       max-width: 1100px;
-      margin: 0 auto;
-      min-height: 440px;
+      margin: 0 auto 40px;
+      min-height: 640px;
       display: flex;
-      align-items: center;
-      justify-content: center;
+      align-items: flex-start;
+      justify-content: flex-start;
     }
 
     .showcase-back-card {
@@ -622,8 +628,9 @@
     }
     .showcase-back-card img {
       width: 100%;
-      height: 380px;
+      height: 420px;
       object-fit: cover;
+      display: block;
       transition: transform 0.5s ease;
     }
     .showcase-back-card:hover img {
@@ -633,7 +640,7 @@
     .showcase-front-card {
       position: absolute;
       right: 4%;
-      top: 30px;
+      top: 40px;
       width: 44%;
       border-radius: 24px;
       overflow: hidden;
@@ -650,7 +657,8 @@
     }
     .showcase-front-card img {
       width: 100%;
-      height: 390px;
+      height: auto;
+      display: block;
       object-fit: cover;
       transition: transform 0.5s ease;
     }
@@ -1008,6 +1016,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 10%;
       transition: transform 0.6s ease;
     }
     .float-card:hover {
@@ -1107,16 +1116,16 @@
        NEW SECTION 11: TRACK RECORD & CUSTOMIZED SOLUTIONS GRID
     ============================================================ */
     .track-record-section {
-      padding: 40px 24px 50px;
-      max-width: min(1600px, 94vw);
+      padding: 40px 24px 60px;
+      max-width: 1100px;
       margin: 0 auto;
     }
 
     .track-record-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 32px;
-      align-items: start;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      align-items: stretch;
       opacity: 0;
       transform: translateY(40px);
       transition: opacity 0.85s ease, transform 0.85s ease;
@@ -1129,138 +1138,261 @@
     .track-left-col {
       display: flex;
       flex-direction: column;
-      gap: 28px;
+      gap: 20px;
+      height: 100%;
     }
 
     .track-top-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 24px;
+      gap: 20px;
+      flex: 1;
     }
 
     .track-card {
       background: #ffffff;
-      border-radius: 24px;
+      border-radius: 20px;
       border: 1.5px solid #eaeaea;
-      padding: 24px;
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      justify-content: flex-start;
+      gap: 14px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
       transition: transform 0.35s ease, box-shadow 0.35s ease;
     }
     .track-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Testimonial quote block inside Card 1 */
+    .track-quote-block {
+      background: #f8f8f8;
+      border-left: 3px solid #111;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 2px;
+    }
+    .track-quote-text {
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #333;
+      font-style: italic;
+      margin-bottom: 8px;
+    }
+    .track-quote-author {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #111;
+      letter-spacing: 0.3px;
+    }
+
+    /* Star rating block inside Card 2 */
+    .track-rating-block {
+      background: #f8f8f8;
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .track-stars {
+      display: flex;
+      gap: 3px;
+    }
+    .track-stars svg {
+      width: 16px;
+      height: 16px;
+      fill: #f5a623;
+    }
+    .track-rating-text {
+      font-size: 12px;
+      color: #555;
+      line-height: 1.5;
+    }
+    .track-rating-score {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111;
+      line-height: 1;
     }
 
     .track-card-img {
-      border-radius: 16px;
+      border-radius: 14px;
       overflow: hidden;
-      height: 140px;
-      margin-bottom: 4px;
+      height: 125px;
+      margin-bottom: 12px;
     }
     .track-card-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
 
     .track-card-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: 'Inter', sans-serif;
       font-size: 19px;
       font-weight: 700;
       color: #111111;
+      line-height: 1.25;
     }
 
     .track-card-desc {
       font-size: 13.5px;
-      line-height: 1.6;
-      color: #555555;
+      line-height: 1.5;
+      color: #222222;
+      margin-top: 6px;
     }
 
     .track-link {
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 500;
       color: #111111;
       text-decoration: underline;
+      text-underline-offset: 3px;
       transition: color 0.2s ease;
+      margin-top: auto;
+      display: inline-block;
     }
-    .track-link:hover { color: #555; }
+    .track-link:hover { color: #555555; }
 
     .track-stat-num {
+      font-family: 'Inter', sans-serif;
       font-size: 46px;
       font-weight: 700;
       color: #111111;
       line-height: 1;
+      display: block;
     }
 
-    /* Customized solutions horizontal card */
+    /* Mini stats row inside Card 1 */
+    .track-mini-stats {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      background: #f5f5f5;
+      border-radius: 14px;
+      padding: 14px 10px;
+      margin-top: 4px;
+    }
+    .track-mini-stat {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .track-mini-num {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+      line-height: 1;
+    }
+    .track-mini-label {
+      font-size: 11px;
+      color: #666;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .track-mini-divider {
+      width: 1px;
+      height: 32px;
+      background: #ddd;
+      flex-shrink: 0;
+    }
+
+    /* Client badge pills in Card 2 */
+    .track-client-pills {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .track-pill {
+      display: inline-block;
+      background: #f5f5f5;
+      border: 1px solid #e5e5e5;
+      border-radius: 50px;
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #222;
+    }
+
+
     .customized-card {
       background: #ffffff;
-      border-radius: 24px;
+      border-radius: 20px;
       border: 1.5px solid #eaeaea;
-      padding: 28px;
+      padding: 24px 24px;
       display: grid;
-      grid-template-columns: 1fr 180px;
-      gap: 24px;
+      grid-template-columns: 1fr 165px;
+      gap: 20px;
       align-items: center;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
       transition: transform 0.35s ease, box-shadow 0.35s ease;
     }
     .customized-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
     }
 
     .customized-text {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
+      gap: 32px;
       height: 100%;
     }
     .customized-subtext {
-      font-size: 14px;
-      line-height: 1.6;
-      color: #444444;
+      font-size: 14.5px;
+      line-height: 1.45;
+      color: #222222;
     }
     .customized-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: 'Inter', sans-serif;
       font-size: 22px;
       font-weight: 700;
       color: #111111;
+      line-height: 1.2;
     }
 
     .customized-img {
       border-radius: 16px;
       overflow: hidden;
       height: 140px;
+      width: 100%;
     }
     .customized-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
 
     /* Right column portrait card — height matches left column */
     .track-right-col {
-      border-radius: 28px;
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
-      height: 420px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      height: 100%;
+      min-height: 100%;
+      display: flex;
     }
     .track-right-col img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top;
+      object-position: center 30%;
       display: block;
       transition: transform 0.5s ease;
     }
     .track-right-col:hover img {
-      transform: scale(1.03);
+      transform: scale(1.02);
     }
 
     /* ============================================================
@@ -1688,12 +1820,13 @@
       .hero-cards-row { gap: 16px; }
       .card-item { width: 180px; height: 125px; border-radius: 16px; }
       
-      .dual-showcase-container { min-height: 380px; }
-      .showcase-back-card img { height: 320px; }
-      .showcase-front-card img { height: 330px; }
+      .dual-showcase-container { min-height: 520px; }
+      .showcase-back-card img { height: 350px; }
+      .showcase-front-card img { height: auto; }
 
       .float-card { display: none; }
-      .track-record-grid { grid-template-columns: 1fr; }
+      .track-record-grid { grid-template-columns: 1fr; gap: 24px; }
+      .track-right-col { min-height: 480px; height: 520px; }
       .sustainability-grid { grid-template-columns: 1fr; }
     }
 
@@ -1736,7 +1869,7 @@
       .showcase-back-card { width: 100%; }
       .showcase-back-card img { height: 280px; }
       .showcase-front-card { position: relative; right: auto; top: auto; width: 90%; margin-top: -60px; margin-left: auto; }
-      .showcase-front-card img { height: 300px; }
+      .showcase-front-card img { height: auto; }
 
       .campaign-section { padding: 40px 24px 60px; }
       .campaign-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -1776,7 +1909,7 @@
       .growth-section { padding: 48px 16px; }
       .showcase-front-card { margin-top: -40px; width: 95%; }
       .showcase-back-card img { height: 240px; }
-      .showcase-front-card img { height: 250px; }
+      .showcase-front-card img { height: auto; }
 
       .trust-banner-section { padding: 60px 16px; gap: 18px; }
       .trust-quote-text { font-size: 20px; }
@@ -1807,6 +1940,7 @@
       .closing-statement-text { font-size: 17px; }
 
       .track-top-row { grid-template-columns: 1fr; }
+      .track-right-col { min-height: 380px; height: 420px; }
       .arch-badge-wrapper { flex-direction: column; height: auto; }
       .arch-card { width: 100%; height: 260px; border-radius: 24px; }
       .years-badge { position: relative; width: 120px; height: 120px; margin-top: -40px; }
@@ -2157,7 +2291,9 @@
         <h2 class="join-title">Join us to unlock business growth streamline strategy and achieve measurable results</h2>
         <p class="join-subtext">Join us to unlock business growth, streamline strategy, and achieve measurable results that drive long-term success and impact.</p>
         
-        <button class="btn-start-journey" id="btn-journey">Start your journey</button>
+        <a href="404.html">
+          <button class="btn-start-journey" id="btn-journey">Start your journey</button>
+        </a>
 
       </div>
 
@@ -2230,23 +2366,56 @@
         <div class="track-top-row">
           <!-- Card 1: Proven Track Record -->
           <div class="track-card">
-            <div>
-              <div class="track-card-img">
-                <img src="images/Rectangle 129.webp" alt="Business plan schedule notebook" />
-              </div>
-              <h3 class="track-card-title">Proven track record</h3>
-              <p class="track-card-desc">Delivering consistent, successful outcomes, showcasing in every project we undertake.</p>
+            <div class="track-card-img">
+              <img src="images/Rectangle 129.webp" alt="Business plan schedule notebook" />
             </div>
-            <a href="404.html" class="track-link">Learn more</a>
+            <h3 class="track-card-title">Proven track record</h3>
+            <p class="track-card-desc">Delivering consistent, successful outcomes, showcasing in every project we undertake.</p>
+            <div class="track-mini-stats">
+              <div class="track-mini-stat">
+                <span class="track-mini-num">120+</span>
+                <span class="track-mini-label">Projects</span>
+              </div>
+              <div class="track-mini-divider"></div>
+              <div class="track-mini-stat">
+                <span class="track-mini-num">12+</span>
+                <span class="track-mini-label">Years</span>
+              </div>
+              <div class="track-mini-divider"></div>
+              <div class="track-mini-stat">
+                <span class="track-mini-num">8</span>
+                <span class="track-mini-label">Industries</span>
+              </div>
+            </div>
+            <div class="track-quote-block">
+              <p class="track-quote-text">"Their strategic insight transformed our operations and doubled our revenue within a year."</p>
+              <span class="track-quote-author">— Sarah M., CEO of NovaCorp</span>
+            </div>
+            <a href="about.html" class="track-link">Learn more</a>
           </div>
 
           <!-- Card 2: Awesome Clients -->
           <div class="track-card">
-            <div>
-              <span class="track-stat-num">56+</span>
-              <h3 class="track-card-title" style="margin-top: 8px;">Awesome clients</h3>
-              <p class="track-card-desc" style="margin-top: 12px;">Partnering with exceptional clients to achieve remarkable results.</p>
+            <span class="track-stat-num">56+</span>
+            <h3 class="track-card-title" style="font-size: 21px;">Awesome clients</h3>
+            <p class="track-card-desc" style="font-size: 14px; line-height: 1.5; color: #444;">Partnering with exceptional clients to achieve remarkable results worldwide.</p>
+            <div class="track-client-pills">
+              <span class="track-pill">🏆 Fortune 500</span>
+              <span class="track-pill">🌍 Global Reach</span>
+              <span class="track-pill">⭐ 98% Satisfaction</span>
             </div>
+            <div class="track-rating-block">
+              <span class="track-rating-score">4.9 / 5</span>
+              <div class="track-stars">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <span class="track-rating-text">Average rating from 56+ satisfied clients</span>
+            </div>
+            <a href="about.html" class="track-link">Meet our clients</a>
           </div>
         </div>
 
